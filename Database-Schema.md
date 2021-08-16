@@ -5,7 +5,7 @@
 
 | id | firstName | lastName | username | email | hashedPassword | avatarUrl |
 | - | - | - | - | - | - | - |
-| serial | string | string | string | string | string | binary string | string |
+| serial | string | string | string | string | binary string | string |
 
 ---
 ## Songs

@@ -1,4 +1,4 @@
-![db schema](https://i.imgur.com/SPP7jzM.png)
+![db schema](https://i.imgur.com/sVV9OXt.png)
 
 ---
 ## Users 

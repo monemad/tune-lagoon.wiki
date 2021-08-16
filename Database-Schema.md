@@ -17,14 +17,14 @@
 > Foreign Key `Songs.userId` references `Users.id`  
 
 ---
-## Song_Likes
+## Song_Votes
 
 | id | songId | userId |
 | - | - | - |
 | serial | int | int |
 
-> Foreign Key `Song_Likes.songId` references `Songs.id`  
-> Foreign Key `Song_Likes.userId` references `Users.id`  
+> Foreign Key `Song_Votes.songId` references `Songs.id`  
+> Foreign Key `Song_Votes.userId` references `Users.id`  
 
 ---
 ## Comments

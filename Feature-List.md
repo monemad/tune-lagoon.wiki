@@ -1,5 +1,3 @@
-# Feature List
-
 ## Songs
 - Create/Upload Songs
 - Read/Play songs
